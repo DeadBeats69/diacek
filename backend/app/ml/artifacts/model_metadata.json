@@ -1,0 +1,251 @@
+{
+  "model_version": "1.0.0",
+  "trained_at": "2026-12-11T11:37:07.743846+00:00",
+  "target": "Diabetes_binary",
+  "class_labels": {
+    "0": "class_0 (tidak terindikasi kelompok diabetes menurut model/dataset)",
+    "1": "class_1 (terindikasi kelompok diabetes menurut model/dataset)"
+  },
+  "algorithm": "DecisionTreeClassifier",
+  "parameters": {
+    "max_depth": 5,
+    "class_weight": "balanced",
+    "random_state": 42
+  },
+  "split_parameters": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratify": true
+  },
+  "full_features": [
+    "HighBP",
+    "HighChol",
+    "CholCheck",
+    "BMI",
+    "Smoker",
+    "Stroke",
+    "HeartDiseaseorAttack",
+    "PhysActivity",
+    "Fruits",
+    "Veggies",
+    "HvyAlcoholConsump",
+    "AnyHealthcare",
+    "NoDocbcCost",
+    "GenHlth",
+    "MentHlth",
+    "PhysHlth",
+    "DiffWalk",
+    "Sex",
+    "Age",
+    "Education",
+    "Income"
+  ],
+  "quick_features": [
+    "HighBP",
+    "GenHlth",
+    "BMI",
+    "Age",
+    "HighChol"
+  ],
+  "top5_observed_on_train": [
+    "HighBP",
+    "GenHlth",
+    "BMI",
+    "Age",
+    "HighChol"
+  ],
+  "dataset": {
+    "filename": "diabetes_binary_health_indicators_BRFSS2015.csv",
+    "sha256": "978de77fd85111681e230da2cd0600ddbeb284481a55149fd0e6e7283bb93b68",
+    "separator": ";",
+    "rows_raw": 253680,
+    "missing_values_total": 0,
+    "rows_with_missing": 0,
+    "duplicates_raw": 24206,
+    "cleaning_strategy": "dropna().drop_duplicates()",
+    "rows_clean": 229474,
+    "validation": {
+      "rows": 229474,
+      "target_distribution": {
+        "class_0": 194377,
+        "class_1": 35097
+      },
+      "binary_check_passed": true,
+      "bounds_check_passed": true
+    }
+  },
+  "train_rows": 183579,
+  "test_rows": 45895,
+  "environment": {
+    "python_version": "3.14.3",
+    "scikit_learn_version": "1.10.0",
+    "pandas_version": "3.1.2",
+    "numpy_version": "2.5.5",
+    "joblib_version": "1.6.0"
+  },
+  "metrics_full": {
+    "accuracy": 0.7031702799869267,
+    "precision_class_0": 0.9363746327976499,
+    "recall_class_0": 0.6969338409301369,
+    "f1_class_0": 0.7991033903054077,
+    "precision_class_1": 0.30530660377358493,
+    "recall_class_1": 0.7377119247756091,
+    "f1_class_1": 0.4318778931565119,
+    "macro_precision": 0.6208406182856174,
+    "macro_recall": 0.717322882852873,
+    "macro_f1": 0.6154906417309598,
+    "weighted_f1": 0.7429413734301903,
+    "roc_auc": 0.79229377455495,
+    "confusion_matrix": [
+      [
+        27094,
+        11782
+      ],
+      [
+        1841,
+        5178
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.9363746327976499,
+        "recall": 0.6969338409301369,
+        "f1-score": 0.7991033903054077,
+        "support": 38876.0
+      },
+      "1": {
+        "precision": 0.30530660377358493,
+        "recall": 0.7377119247756091,
+        "f1-score": 0.4318778931565119,
+        "support": 7019.0
+      },
+      "accuracy": 0.7031702799869267,
+      "macro avg": {
+        "precision": 0.6208406182856174,
+        "recall": 0.717322882852873,
+        "f1-score": 0.6154906417309598,
+        "support": 45895.0
+      },
+      "weighted avg": {
+        "precision": 0.8398615813602403,
+        "recall": 0.7031702799869267,
+        "f1-score": 0.7429413734301903,
+        "support": 45895.0
+      }
+    }
+  },
+  "metrics_quick": {
+    "accuracy": 0.7031702799869267,
+    "precision_class_0": 0.9363746327976499,
+    "recall_class_0": 0.6969338409301369,
+    "f1_class_0": 0.7991033903054077,
+    "precision_class_1": 0.30530660377358493,
+    "recall_class_1": 0.7377119247756091,
+    "f1_class_1": 0.4318778931565119,
+    "macro_precision": 0.6208406182856174,
+    "macro_recall": 0.717322882852873,
+    "macro_f1": 0.6154906417309598,
+    "weighted_f1": 0.7429413734301903,
+    "roc_auc": 0.7921579721122365,
+    "confusion_matrix": [
+      [
+        27094,
+        11782
+      ],
+      [
+        1841,
+        5178
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.9363746327976499,
+        "recall": 0.6969338409301369,
+        "f1-score": 0.7991033903054077,
+        "support": 38876.0
+      },
+      "1": {
+        "precision": 0.30530660377358493,
+        "recall": 0.7377119247756091,
+        "f1-score": 0.4318778931565119,
+        "support": 7019.0
+      },
+      "accuracy": 0.7031702799869267,
+      "macro avg": {
+        "precision": 0.6208406182856174,
+        "recall": 0.717322882852873,
+        "f1-score": 0.6154906417309598,
+        "support": 45895.0
+      },
+      "weighted avg": {
+        "precision": 0.8398615813602403,
+        "recall": 0.7031702799869267,
+        "f1-score": 0.7429413734301903,
+        "support": 45895.0
+      }
+    }
+  },
+  "feature_importance_full": {
+    "HighBP": 0.49073807939567443,
+    "GenHlth": 0.27651552492632187,
+    "BMI": 0.09790255417933613,
+    "Age": 0.09662803809487111,
+    "HighChol": 0.036354207957776774,
+    "Sex": 0.0018615954460195585,
+    "CholCheck": 0.0,
+    "Smoker": 0.0,
+    "Stroke": 0.0,
+    "HeartDiseaseorAttack": 0.0,
+    "PhysActivity": 0.0,
+    "Fruits": 0.0,
+    "Veggies": 0.0,
+    "HvyAlcoholConsump": 0.0,
+    "AnyHealthcare": 0.0,
+    "NoDocbcCost": 0.0,
+    "MentHlth": 0.0,
+    "PhysHlth": 0.0,
+    "DiffWalk": 0.0,
+    "Education": 0.0,
+    "Income": 0.0
+  },
+  "feature_importance_quick": {
+    "HighBP": 0.4910403520254444,
+    "GenHlth": 0.27793263306967075,
+    "BMI": 0.09796285775842281,
+    "Age": 0.09668755662835933,
+    "HighChol": 0.036376600518102695
+  },
+  "duplication_comparison_experiment": {
+    "strategy": "dropna_only_keep_duplicates",
+    "rows_clean": 253680,
+    "train_rows": 202944,
+    "test_rows": 50736,
+    "target_distribution": {
+      "class_0": 218334,
+      "class_1": 35346
+    },
+    "metrics_full": {
+      "accuracy": 0.6978476821192053,
+      "precision_class_1": 0.28425176286236614,
+      "recall_class_1": 0.7698401471212336,
+      "f1_class_1": 0.41519798580910966,
+      "roc_auc": 0.8011051699632019,
+      "confusion_matrix": [
+        [
+          29964,
+          13703
+        ],
+        [
+          1627,
+          5442
+        ]
+      ]
+    }
+  },
+  "limitations": [
+    "Model dilatih pada data survei cross-sectional BRFSS 2015, bukan data prospektif kejadian diabetes di masa depan.",
+    "Precision kelas 1 sekitar 28.7% (recall ~78.3%), sehingga banyak prediksi kelas 1 yang pada data uji merupakan kelas 0.",
+    "Keluaran model adalah klasifikasi statistik berdasarkan pola dataset, bukan diagnosis medis.",
+    "Feature importance mencerminkan kontribusi pemisahan node pada pohon, bukan hubungan sebab-akibat klinis."
+  ]
+}
